@@ -63,7 +63,7 @@ Algoritmo Reserva_Asientos_Cine
         Escribir "3. Cancelar reserva"
         Escribir "4. Resumen de ventas"
         Escribir "5. Salir"
-        Escribir "  "
+		Escribir ""
         Escribir "Seleccione una opcion:"
         Leer opcion
 		
@@ -154,7 +154,7 @@ Algoritmo Reserva_Asientos_Cine
 							
                             Para k <- 1 Hasta i - 1 Hacer
 								
-                                Si filaCompra[k] = filaTemporal Y asientoCompra[k] = asientoTemporal Entonces
+                                 Si filaCompra[k] = filaTemporal Y asientoCompra[k] = asientoTemporal Entonces
                                     repetido <- Verdadero
                                 FinSi
 								
